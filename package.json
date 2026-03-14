@@ -1,0 +1,44 @@
+{
+  "name": "apple-liquid-glass-ui",
+  "version": "1.0.0",
+  "description": "Apple VisionOS-style liquid glass UI skill for Codex",
+  "main": "index.js",
+  "bin": {
+    "apple-liquid-glass-ui": "./bin/install.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "node ./bin/install.js"
+  },
+  "keywords": [
+    "codex",
+    "skill",
+    "apple",
+    "visionos",
+    "glass",
+    "ui",
+    "glassmorphism",
+    "liquid",
+    "design"
+  ],
+  "author": "xxxd86",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xxxd86/apple-liquid-glass-ui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xxxd86/apple-liquid-glass-ui/issues"
+  },
+  "homepage": "https://github.com/xxxd86/apple-liquid-glass-ui#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "SKILL.md",
+    "agents/",
+    "references/",
+    "README.md"
+  ]
+}

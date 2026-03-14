@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Liquid Glass Demo Navbar</title>
+    <link rel="stylesheet" href="./design-tokens.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: #0d0f14;
+        color: #e8edf4;
+      }
+      .nav {
+        position: relative;
+        display: inline-flex;
+        gap: 10px;
+        padding: 10px 16px;
+        border-radius: var(--radius-pill);
+        background: rgba(255, 255, 255, 0.5);
+        backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturation));
+        box-shadow: 0 10px 40px var(--glass-shadow-deep);
+      }
+      .nav button {
+        position: relative;
+        z-index: 1;
+        border: none;
+        background: transparent;
+        color: inherit;
+        padding: 8px 14px;
+        border-radius: 999px;
+        cursor: pointer;
+        transition: transform 120ms var(--spring);
+      }
+      .nav button:active {
+        transform: scale(0.92);
+      }
+      .indicator {
+        position: absolute;
+        inset: 6px;
+        width: 72px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.35);
+        transition: transform 520ms var(--spring);
+      }
+      .nav[data-active="1"] .indicator {
+        transform: translateX(0);
+      }
+      .nav[data-active="2"] .indicator {
+        transform: translateX(78px);
+      }
+      .nav[data-active="3"] .indicator {
+        transform: translateX(156px);
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="nav" data-active="1">
+      <div class="indicator" aria-hidden="true"></div>
+      <button>Home</button>
+      <button>Call</button>
+      <button>List</button>
+    </nav>
+  </body>
+</html>

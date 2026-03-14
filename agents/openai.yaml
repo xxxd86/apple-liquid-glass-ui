@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Liquid Glass UI"
+  short_description: "Apple-grade glass UI generator"
+  default_prompt: "Use $apple-liquid-glass-ui to generate a single-file VisionOS-style liquid glass UI."
